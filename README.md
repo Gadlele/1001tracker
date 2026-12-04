@@ -1,8 +1,5 @@
-# 1001 Tracker – presentation page
+# 1001tracker.com
 
-Single static page (`index.html` + `assets/`), ready for GitHub Pages.
+The 1001 Tracker website moved to https://gadlele.com/1001tracker/ (repo `Gadlele/gadlele.com`).
 
-Placeholders to replace in `index.html`: `APP_STORE_URL`, `GOOGLE_PLAY_URL`,
-(privacy, terms and contact are filled in).
-
-Store badges are the official ones from Apple and Google, used unmodified.
+Every page here only redirects to the same page on the new address. Keep this repo, its CNAME and the domain 1001tracker.com: old links (stores, posts, older app versions) still point here.
